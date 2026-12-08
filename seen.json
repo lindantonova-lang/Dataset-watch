@@ -173,6 +173,7 @@
 "csu-od:100005-26:20260831",
 "csu-od:110079-26:20260608",
 "csu-od:110079-26:20260907",
+"csu-od:110079-26:20261208",
 "csu-od:120016-26:20260312",
 "csu-od:120016-26:20260407",
 "csu-od:120016-26:20260507",
@@ -183,6 +184,7 @@
 "csu-od:120016-26:20260904",
 "csu-od:120016-26:20261008",
 "csu-od:120016-26:20261105",
+"csu-od:120016-26:20261208",
 "csu-od:120018-26:20260331",
 "csu-od:120035-26:20260331",
 "csu-od:120035-26:20260428",
@@ -289,6 +291,7 @@
 "csu-od:180026-26:20260904",
 "csu-od:180026-26:20261008",
 "csu-od:180026-26:20261109",
+"csu-od:180026-26:20261208",
 "csu-od:180028-26:20260331",
 "csu-od:190029-26:20261113",
 "csu-od:200027-26:20260312",
@@ -532,5 +535,6 @@
 "csu-pub:https://csu.gov.cz/produkty/zakladni-tendence-demografickeho-socialniho-a-ekonomickeho-vyvoje-stredoceskeho-kraje-2025",
 "csu-pub:https://csu.gov.cz/produkty/zakladni-tendence-demografickeho-socialniho-a-ekonomickeho-vyvoje-usteckeho-kraje-2025",
 "csu-pub:https://csu.gov.cz/produkty/zakladni-tendence-demografickeho-socialniho-a-ekonomickeho-vyvoje-zlinskeho-kraje-2025",
-"csu-pub:https://csu.gov.cz/produkty/zamestnanost-a-nezamestnanost-podle-vysledku-vsps-ctvrtletni-udaje-2-ctvrtleti-2026"
+"csu-pub:https://csu.gov.cz/produkty/zamestnanost-a-nezamestnanost-podle-vysledku-vsps-ctvrtletni-udaje-2-ctvrtleti-2026",
+"csu-pub:https://csu.gov.cz/produkty/zdravi-v-cesku-ehis-2025"
 ]
